@@ -1,4 +1,4 @@
-# COOL Christmas Game Night
+# COOL Toronto Christmas Game Night
 
 A standalone, responsive Christmas-themed party game for three teams. Open `index.html` in a modern browser. No dependencies, build step, API key, or server required.
 
